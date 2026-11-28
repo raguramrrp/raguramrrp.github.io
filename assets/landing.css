@@ -1209,6 +1209,7 @@ body {
     align-items: center;
     perspective: 1200px;
     z-index: 25;
+    pointer-events: none !important; /* Pass hits directly to interactive descendants */
 }
 
 .macbook-stage {
@@ -1217,6 +1218,7 @@ body {
     flex-direction: column;
     align-items: center;
     transform: scale(clamp(0.55, 0.8vw, 0.95));
+    pointer-events: none !important;
 }
 
 .macbook-chassis {
@@ -1224,6 +1226,7 @@ body {
     width: 580px;
     transform-style: preserve-3d;
     transition: transform 0.4s ease;
+    pointer-events: none !important;
 }
 
 /* SCREEN LID (3D ROTATING TOP) */
@@ -1236,23 +1239,28 @@ body {
     transform: rotateX(-126deg);
     transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: 30;
+    pointer-events: none !important;
 }
 
 .macbook-chassis.is-open .macbook-lid {
     transform: rotateX(2deg);
     z-index: 30;
+    pointer-events: none !important;
 }
 
 .macbook-chassis:not(.is-open) .macbook-lid {
     z-index: 60;
+    pointer-events: auto !important;
 }
 
 .macbook-chassis:not(.is-open) .lid-screen {
     pointer-events: none !important;
+    visibility: hidden;
 }
 
 .macbook-chassis.is-open .lid-screen {
     pointer-events: auto !important;
+    visibility: visible;
 }
 
 .macbook-chassis:not(.is-open) .lid-cover {
@@ -1264,6 +1272,30 @@ body {
 .macbook-chassis.is-open .lid-cover {
     display: none !important;
     pointer-events: none !important;
+}
+
+/* ALL INTERACTIVE SCREEN & CONTROLS GUARANTEED POINTER-EVENTS */
+.lid-screen,
+.screen-glass,
+.screen-contact-hub,
+.screen-reels-container,
+.reels-carousel,
+.reel-slide.is-active,
+.reel-info,
+.reel-actions,
+.reel-btn,
+.reel-nav-bar,
+.reel-nav-arrow,
+.reel-play-btn,
+.reel-counter-wrap,
+.screen-view-tabs,
+.screen-tab-btn,
+.terminal-body,
+.term-channel-card,
+.macbook-base,
+.lid-cover,
+.keyboard-power-key {
+    pointer-events: auto !important;
 }
 
 /* SCREEN DISPLAY FRONT */
@@ -1488,20 +1520,29 @@ body {
 .reel-slide {
     position: absolute;
     inset: 0;
-    display: flex;
+    display: none;
     flex-direction: column;
     opacity: 0;
-    transform: scale(0.97) translateX(15px);
-    transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    pointer-events: none;
+    pointer-events: none !important;
     z-index: 1;
 }
 
 .reel-slide.is-active {
-    opacity: 1;
-    transform: scale(1) translateX(0);
-    pointer-events: auto;
-    z-index: 2;
+    display: flex !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    visibility: visible !important;
+    z-index: 20;
+}
+
+.reel-slide:not(.is-active) {
+    display: none !important;
+    pointer-events: none !important;
+    visibility: hidden !important;
+}
+
+.reel-slide:not(.is-active) * {
+    pointer-events: none !important;
 }
 
 .reel-media-wrap {
@@ -1557,6 +1598,8 @@ body {
     background: linear-gradient(180deg, rgba(8, 14, 15, 0.96) 0%, rgba(3, 6, 7, 0.98) 100%);
     flex: 1;
     gap: 10px;
+    position: relative;
+    z-index: 25;
 }
 
 .reel-header {
@@ -1589,6 +1632,8 @@ body {
     align-items: center;
     gap: 6px;
     flex-shrink: 0;
+    position: relative;
+    z-index: 30;
 }
 
 .reel-btn {
@@ -1603,9 +1648,17 @@ body {
     cursor: pointer !important;
     pointer-events: auto !important;
     position: relative;
-    z-index: 30;
+    z-index: 40;
     touch-action: manipulation;
     transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reel-btn span,
+.screen-tab-btn span,
+.strip-link span,
+.reel-nav-arrow span,
+.reel-play-btn span {
+    pointer-events: none !important;
 }
 
 .reel-btn-primary {
@@ -1641,14 +1694,15 @@ body {
     transform: translateY(0) scale(0.97);
 }
 
-/* REEL CONTROLS (ARROWS + DOTS) */
+/* REEL CONTROLS (ARROWS + SLIDE COUNTER & PROGRESS) */
 .reel-nav-bar {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    gap: 10px;
     padding: 5px 0 2px;
-    z-index: 10;
+    z-index: 30;
+    position: relative;
 }
 
 .reel-nav-arrow {
@@ -1675,26 +1729,61 @@ body {
     transform: scale(1.12);
 }
 
-.reel-dots {
+.reel-counter-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-width: 80px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.reel-counter-badge {
+    font-size: 9.5px;
+    font-weight: 700;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #10e89f;
+    letter-spacing: 0.5px;
+}
+
+.reel-progress-track {
+    width: 70px;
+    height: 3px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.12);
+    overflow: hidden;
+}
+
+.reel-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #10e89f, #34d399);
+    border-radius: 2px;
+    transition: width 0.35s ease;
+    box-shadow: 0 0 6px rgba(16, 232, 159, 0.7);
+}
+
+.reel-play-btn {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 8px;
     display: flex;
     align-items: center;
-    gap: 5px;
-}
-
-.reel-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 3px;
-    background: rgba(255, 255, 255, 0.22);
+    justify-content: center;
     cursor: pointer !important;
     pointer-events: auto !important;
-    transition: all 0.25s ease;
+    transition: all 0.2s ease;
+    touch-action: manipulation;
 }
 
-.reel-dot.is-active {
-    width: 15px;
-    background: #10e89f;
-    box-shadow: 0 0 8px rgba(16, 232, 159, 0.6);
+.reel-play-btn:hover {
+    background: rgba(16, 232, 159, 0.2);
+    border-color: #10e89f;
+    color: #10e89f;
 }
 
 /* MINI QUICK-CONTACT STRIP AT REEL BOTTOM */
