@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALLORYX | Ragu Ram P</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/cosmic.css">
+    <link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="grid"></div>
+    <div class="blob blob-one"></div>
+    <div class="blob blob-two"></div>
+    <div class="blob blob-three"></div>
+    <div class="noise"></div>
+    <div id="particles"></div>
+
+    <!-- TOP NAVIGATION -->
+    <nav class="proj-nav">
+        <a class="pill-btn pill-btn--back" href="../ai-ml.html" data-nav="../ai-ml.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+            <span>Back to AI, ML &amp; Computer Vision</span>
+        </a>
+
+        <div class="nav-status">
+            <span class="status-dot-cyan"></span>
+            <span>RAGU RAM P &bull; PROJECT 06 OF 38</span>
+        </div>
+
+        <div class="nav-actions-right">
+            <a class="pill-btn" href="../2.html" data-nav="../2.html">Domains</a>
+            <a class="pill-btn" href="../github-vault.html" data-nav="../github-vault.html">Repositories</a>
+            <a class="pill-btn" href="https://github.com/raguramrrp/90-days-90-projects-day-36-calloryx" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SPLIT -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="status-dot-green"></span>
+                        <span>PROJECT 06 &bull; DAY 36 OF 90 &bull; SPEECH &amp; CONVERSATION INTELLIGENCE</span>
+                    </div>
+                    <h1 class="hero-title">CALLORYX<br>CALL CENTER AI.</h1>
+                    <p class="hero-text">A full-stack AI call center operations and conversation intelligence platform uniting live softphone telephony, acoustic RMS-VAD &amp; Whisper speech pipelines, grounded AI Copilot guidance, visual AI Voice Operator flows, and automated PDF/CSV intelligence reports.</p>
+                    <div class="hero-actions">
+                        <a class="btn-primary-glow" href="https://github.com/raguramrrp/90-days-90-projects-day-36-calloryx" target="_blank" rel="noopener noreferrer">
+                            <span>View Repository on GitHub &nearr;</span>
+                        </a>
+                        <a class="pill-btn" href="#architecture">Architecture &darr;</a>
+                        <a class="pill-btn" href="#showcase">Screenshots &darr;</a>
+                    </div>
+                    <div class="hero-tags"><span class="tag">React 18</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">Scikit-Learn TF-IDF</span><span class="tag">RMS-VAD / Whisper</span><span class="tag">SQLAlchemy 2</span><span class="tag">ReportLab</span><span class="tag">7/7 Pytest + 3/3 Vitest</span></div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="image-frame">
+                        <img src="../images/projects/day-36/02_command_workspace_live.png" alt="CALLORYX Preview" data-zoomable data-caption="CALLORYX Command Workspace — Live Call Queue, Waveform Softphone Controls, Synced Transcript &amp; Grounded AI Copilot">
+                    </div>
+                    <div class="floating-stat stat1">
+                        <div class="stat-small">SCHEMA &amp; REPORTS</div>
+                        <div class="stat-big green">35 Tables &bull; 12 Reports</div>
+                    </div>
+                    <div class="floating-stat stat2">
+                        <div class="stat-small">AUTOMATED TESTS</div>
+                        <div class="stat-big cyan">7 Pytest + 3 Vitest</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK METRICS BAR -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-number">AI Copilot</div>
+                <div class="stat-label">Grounded Service Catalogue RAG</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">12-Node Flow</div>
+                <div class="stat-label">Visual AI Voice Operators</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">Speech AI</div>
+                <div class="stat-label">RMS-VAD &amp; Faster-Whisper</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">4 Gateways</div>
+                <div class="stat-label">Local, Twilio, Exotel &amp; SIP</div>
+            </div>
+        </div>
+
+        <!-- 01 OVERVIEW -->
+        <section class="section" id="overview">
+            <div class="label">01 / Overview</div>
+            <h2 class="section-title">TURNING LIVE CALLS &amp; RECORDINGS INTO STRUCTURED INTELLIGENCE.</h2>
+            <p class="section-description">Support and sales teams lose high-value customer objections, complaints, and commitments across disconnected phone tools and unindexed audio files. CALLORYX consolidates softphone operations, speech/NLP extraction, grounded Copilot replies, and QA governance in one workspace.</p>
+
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-number">01</div>
+                    <h3>3-Column Command Workspace</h3>
+                    <p>Live call queue, waveform softphone controls (Mute, Hold, Transfer, End Call), synced transcript, customer context, and grounded AI Copilot.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">02</div>
+                    <h3>Audio &amp; Speech Pipeline</h3>
+                    <p>Consent-verified WAV/MP3/M4A/OGG/FLAC uploads, RMS waveform peak extraction, acoustic RMS-VAD turn segmentation, and optional faster-whisper STT.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">03</div>
+                    <h3>Customer Feedback NLP</h3>
+                    <p>Extracts verbatim customer quotations linked to transcript timestamps across 12 feedback categories, sentiment indicators, and TF-IDF topics.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">04</div>
+                    <h3>AI Voice Operators</h3>
+                    <p>Visual 12-node Conversation Flow Builder and interactive Flow Console grounded strictly in configured Service Catalogue and Knowledge Base entries.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">05</div>
+                    <h3>Campaigns, CRM &amp; QA</h3>
+                    <p>Outbound CSV campaign imports with DND opt-out validation, Leads/Tickets/Bookings outcomes, and 9-criterion supervisor QA scorecards.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">06</div>
+                    <h3>Compliance &amp; Reporting</h3>
+                    <p>4-role JWT RBAC, HMAC webhook verification, append-only audit logs, and ReportLab PDF + Pandas CSV exports across 12 report types.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 ARCHITECTURE -->
+        <section class="section" id="architecture">
+            <div class="label">02 / Architecture</div>
+            <h2 class="section-title">HOW IT WORKS.</h2>
+            <p class="section-description">Clean-slate telephony, speech segmentation, grounded TF-IDF retrieval, and reporting pipeline built on FastAPI and React 18.</p>
+
+            <div class="pipeline">
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 01</div>
+                    <h3>Telephony Gateway</h3>
+                    <p>Local Voice Gateway, Twilio, Exotel, or SIP with HMAC &amp; DND guards.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 02</div>
+                    <h3>Audio &amp; VAD Pipeline</h3>
+                    <p>Consent-checked upload, RMS waveform peaks, and VAD / Whisper transcription.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 03</div>
+                    <h3>Grounded AI Copilot</h3>
+                    <p>Scikit-learn TF-IDF retrieval from verified Service Catalogue &amp; KB entries.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 04</div>
+                    <h3>Feedback &amp; QA Mining</h3>
+                    <p>Extracts verbatim objections, intents, and 9-criterion QA evaluations.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 05</div>
+                    <h3>Reports &amp; Audit</h3>
+                    <p>Generates 12 operational ReportLab PDF &amp; Pandas CSV intelligence reports.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 SCREENSHOTS -->
+        <section class="section" id="showcase">
+            <div class="label">03 / Screenshots</div>
+            <h2 class="section-title">APPLICATION SCREENSHOTS.</h2>
+            <p class="section-description">
+                Redacted UI screens captured from the running CALLORYX platform. Click any image to view full size.
+            </p>
+
+            <div class="gallery-wrapper">
+                <div class="dashboard-showcase">
+                    <img id="galleryMainImg" src="../images/projects/day-36/02_command_workspace_live.png" alt="CALLORYX Command Workspace" data-zoomable data-caption="CALLORYX Command Workspace — Live Queue, Waveform Softphone Controls, Synced Transcript &amp; Grounded AI Copilot">
+                </div>
+                <div class="gallery-bar">
+                    <span class="gallery-caption" id="galleryCaption">CALLORYX Command Workspace — Live Queue, Waveform Softphone Controls, Synced Transcript &amp; Grounded AI Copilot</span>
+                    <span class="gallery-hint">Click image to enlarge</span>
+                </div>
+                <div class="gallery-thumbs">
+                    <button type="button" class="gallery-thumb active" data-src="../images/projects/day-36/02_command_workspace_live.png" data-caption="CALLORYX Command Workspace — Live Queue, Waveform Softphone Controls, Synced Transcript &amp; Grounded AI Copilot"><img src="../images/projects/day-36/02_command_workspace_live.png" alt="Command Workspace Thumbnail"><span>Command Workspace</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/03_command_insights_tab.png" data-caption="CALLORYX Command Insights — Grounded Service Catalogue Suggestions &amp; Call Outcome Actions"><img src="../images/projects/day-36/03_command_insights_tab.png" alt="Command Insights Thumbnail"><span>Copilot Insights</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/06_recordings_library.png" data-caption="CALLORYX Recordings Library — Consent-Verified Audio Playback, Waveform Seeking &amp; Transcripts"><img src="../images/projects/day-36/06_recordings_library.png" alt="Recordings Library Thumbnail"><span>Recordings</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/07_ai_operators_flow_builder.png" data-caption="CALLORYX AI Voice Operators — Visual 12-Node Conversation Flow Builder"><img src="../images/projects/day-36/07_ai_operators_flow_builder.png" alt="AI Operators Thumbnail"><span>AI Operators</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/09_campaigns_management.png" data-caption="CALLORYX Outbound Campaigns — CSV Contact Import with DND Opt-Out &amp; Calling-Hour Validation"><img src="../images/projects/day-36/09_campaigns_management.png" alt="Campaigns Thumbnail"><span>Campaigns</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/10_customers_directory.png" data-caption="CALLORYX Customer Directory — Consent Status, Merge Workflows &amp; Interaction History"><img src="../images/projects/day-36/10_customers_directory.png" alt="Customers Directory Thumbnail"><span>Customers</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/11_feedback_conversation_insights.png" data-caption="CALLORYX Conversation Intelligence — Timestamped Customer Feedback, Objections &amp; Topic Clusters"><img src="../images/projects/day-36/11_feedback_conversation_insights.png" alt="Conversation Insights Thumbnail"><span>Feedback Insights</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-36/12_reports_center.png" data-caption="CALLORYX Reports Center — 12 Operational &amp; AI Intelligence Reports in PDF &amp; CSV"><img src="../images/projects/day-36/12_reports_center.png" alt="Reports Center Thumbnail"><span>Reports Center</span></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 TECHNICAL SPECS -->
+        <section class="section" id="specs">
+            <div class="label">04 / Technical Details</div>
+            <h2 class="section-title">SPEECH, TELEPHONY &amp; COMPLIANCE SPECS.</h2>
+            <p class="section-description">
+                Key modules, privacy safeguards, and automated verification results documented in the repository.
+            </p>
+
+            <div class="performance-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subsystem</th>
+                            <th>Technical Implementation</th>
+                            <th>Verified Capability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Relational Schema</strong></td>
+                            <td>SQLAlchemy 2 + Alembic across 35 tables</td>
+                            <td class="metric-highlight">Blank starter with zero preloaded PII</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Speech &amp; NLP</strong></td>
+                            <td>Acoustic RMS-VAD, faster-whisper &amp; TF-IDF</td>
+                            <td class="metric-highlight">Grounded replies without hallucinated prices</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Consent &amp; DND</strong></td>
+                            <td>consent_verified=true &amp; opted_out guards</td>
+                            <td class="metric-highlight">4-role RBAC &amp; immutable audit_logs</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Test Coverage</strong></td>
+                            <td>Backend Pytest &amp; Frontend Vitest + Vite build</td>
+                            <td class="metric-highlight">7/7 Pytest &amp; 3/3 Vitest passed cleanly</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 05 TECHNOLOGY STACK -->
+        <section class="section" id="stack">
+            <div class="label">05 / Tech Stack</div>
+            <h2 class="section-title">CORE TECHNOLOGIES.</h2>
+            <p class="section-description">Frameworks, speech/NLP libraries, telephony abstractions, and testing tools powering CALLORYX.</p>
+
+            <div class="tech-grid">
+                <div class="tech">
+                    <div class="tech-type">FRONTEND UI</div>
+                    <div class="tech-name">React 18 &bull; TypeScript &bull; Tailwind</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">BACKEND API</div>
+                    <div class="tech-name">FastAPI &bull; Uvicorn &bull; Pydantic</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">SPEECH &amp; NLP</div>
+                    <div class="tech-name">Scikit-Learn &bull; RMS-VAD &bull; Whisper</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">DATABASE ORM</div>
+                    <div class="tech-name">SQLAlchemy 2 &bull; Alembic &bull; SQLite</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">REPORTING</div>
+                    <div class="tech-name">ReportLab PDF &bull; Pandas CSV</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">TEST SUITE</div>
+                    <div class="tech-name">Pytest (7/7) &bull; Vitest (3/3)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 ROADMAP -->
+        <section class="section" id="roadmap">
+            <div class="label">06 / Next Steps</div>
+            <h2 class="section-title">FUTURE ENHANCEMENTS.</h2>
+            <p class="section-description">Upcoming telephony and multilingual voice intelligence expansions for CALLORYX.</p>
+
+            <div class="future-grid">
+                <div class="future">Live WebRTC browser softphone streaming with real-time diarized captions.</div>
+                <div class="future">Fine-tuned Tamil &amp; Tanglish Whisper acoustic model support for regional call centers.</div>
+                <div class="future">Automated post-call CRM webhook dispatch for Salesforce and HubSpot sync.</div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final">
+            <div class="final-small">OPEN-SOURCE PROJECT &bull; GITHUB.COM/RAGURAMRRP</div>
+            <h2>EXPLORE SOURCE &amp; DOCS.</h2>
+            <p>
+                View the complete codebase, architecture documentation, quick-launch scripts, and automated test suites on GitHub.
+            </p>
+            <div class="final-buttons">
+                <a class="cta" href="../ai-ml.html" data-nav="../ai-ml.html">&larr; Back to AI, ML &amp; Computer Vision</a>
+                <a class="cta" href="../2.html" data-nav="../2.html">All Domains</a>
+                <a class="cta" href="../assets/Ragu_Ram_P_Resume.pdf" download="Ragu_Ram_P_Resume.pdf">Download Resume (PDF)</a>
+                <a class="cta" href="https://github.com/raguramrrp/90-days-90-projects-day-36-calloryx" target="_blank" rel="noopener noreferrer">View Source on GitHub &nearr;</a>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-transition" id="pageTransition"></div>
+    <script src="../assets/cosmic.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEKHIVRA | Ragu Ram P</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/cosmic.css">
+    <link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="grid"></div>
+    <div class="blob blob-one"></div>
+    <div class="blob blob-two"></div>
+    <div class="blob blob-three"></div>
+    <div class="noise"></div>
+    <div id="particles"></div>
+
+    <!-- TOP NAVIGATION -->
+    <nav class="proj-nav">
+        <a class="pill-btn pill-btn--back" href="../document-ai.html" data-nav="../document-ai.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+            <span>Back to Document AI &amp; NLP</span>
+        </a>
+
+        <div class="nav-status">
+            <span class="status-dot-cyan"></span>
+            <span>RAGU RAM P &bull; PROJECT 13 OF 38</span>
+        </div>
+
+        <div class="nav-actions-right">
+            <a class="pill-btn" href="../2.html" data-nav="../2.html">Domains</a>
+            <a class="pill-btn" href="../github-vault.html" data-nav="../github-vault.html">Repositories</a>
+            <a class="pill-btn" href="https://github.com/raguramrrp/90-days-90-projects-day-32-lekhivra" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SPLIT -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="status-dot-green"></span>
+                        <span>PROJECT 13 &bull; DAY 32 OF 90 &bull; HANDWRITING RECOGNITION &amp; OCR</span>
+                    </div>
+                    <h1 class="hero-title">LEKHIVRA<br>HANDWRITING OCR AI.</h1>
+                    <p class="hero-text">A 100% local-first handwritten document recognition and extraction platform combining OpenCV preprocessing, Microsoft TrOCR handwriting transformers, Tesseract v5 LSTM OCR, unified diff correction auditing, and multi-format PDF/JSON/CSV exports.</p>
+                    <div class="hero-actions">
+                        <a class="btn-primary-glow" href="https://github.com/raguramrrp/90-days-90-projects-day-32-lekhivra" target="_blank" rel="noopener noreferrer">
+                            <span>View Repository on GitHub &nearr;</span>
+                        </a>
+                        <a class="pill-btn" href="#architecture">Architecture &darr;</a>
+                        <a class="pill-btn" href="#showcase">Screenshots &darr;</a>
+                    </div>
+                    <div class="hero-tags"><span class="tag">Python 3.11+</span><span class="tag">Streamlit</span><span class="tag">Microsoft TrOCR</span><span class="tag">OpenCV</span><span class="tag">Tesseract v5</span><span class="tag">PyPDFium2</span><span class="tag">SQLAlchemy + SQLite</span><span class="tag">Pytest + AppTest</span></div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="image-frame">
+                        <img src="../images/projects/day-32/01_overview.png" alt="LEKHIVRA Preview" data-zoomable data-caption="LEKHIVRA Overview Dashboard — Document KPIs, Recent Handwritten Scans &amp; Plotly Processing Analytics">
+                    </div>
+                    <div class="floating-stat stat1">
+                        <div class="stat-small">DUAL OCR ENGINE</div>
+                        <div class="stat-big green">TrOCR + Tesseract v5</div>
+                    </div>
+                    <div class="floating-stat stat2">
+                        <div class="stat-small">WORKSPACES</div>
+                        <div class="stat-big cyan">7 Coherent Modules</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK METRICS BAR -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-number">TrOCR + CV</div>
+                <div class="stat-label">Line-Segmented Handwriting AI</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">OpenCV Lab</div>
+                <div class="stat-label">Deskew, CLAHE &amp; Denoising</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">Diff Audit</div>
+                <div class="stat-label">Revision History &amp; Field Parser</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">5 Formats</div>
+                <div class="stat-label">TXT, JSON, CSV, MD &amp; PDF</div>
+            </div>
+        </div>
+
+        <!-- 01 OVERVIEW -->
+        <section class="section" id="overview">
+            <div class="label">01 / Overview</div>
+            <h2 class="section-title">FROM HANDWRITTEN PAGES TO SEARCHABLE DIGITAL RECORDS.</h2>
+            <p class="section-description">Handwritten lecture notes, intake forms, and field inspection sheets stay trapped inside static scans while cloud OCR APIs raise privacy and recurring cost concerns. LEKHIVRA runs local TrOCR and Tesseract pipelines with human-in-the-loop diff auditing.</p>
+
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-number">01</div>
+                    <h3>OpenCV Preprocessing Pipeline</h3>
+                    <p>Grayscale upscaling, Non-Local Means denoising, CLAHE contrast enhancement, contour skew estimation &amp; deskewing, and adaptive Gaussian/Otsu thresholding.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">02</div>
+                    <h3>Dual-Engine Local Recognition</h3>
+                    <p>OpenCV horizontal line segmentation + Microsoft TrOCR (trocr-base-handwritten) for cursive handwriting, paired with Tesseract v5 for printed text.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">03</div>
+                    <h3>Side-by-Side Transcription Editor</h3>
+                    <p>Synchronized page viewer beside editable transcriptions, read-only AI baseline, unified diff comparison, and timestamped revision history.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">04</div>
+                    <h3>Structured Entity Extraction</h3>
+                    <p>Automatically extracts Name, Date, Phone, and Email fields from recognized handwritten forms alongside multi-page PDF rendering via PyPDFium2.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">05</div>
+                    <h3>Archive &amp; Batch Queue</h3>
+                    <p>Searchable, filterable, paginated SQLite document archive plus sequential multi-file batch processing across JPG, PNG, multi-frame TIFF, and PDF.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">06</div>
+                    <h3>100% Local Privacy &amp; Exports</h3>
+                    <p>Zero external API calls; persisted SQLite metrics drive Plotly analytics and multi-format exports (TXT, JSON, CSV, Markdown, ReportLab PDF).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 ARCHITECTURE -->
+        <section class="section" id="architecture">
+            <div class="label">02 / Architecture</div>
+            <h2 class="section-title">HOW IT WORKS.</h2>
+            <p class="section-description">Modular local document intelligence architecture across 7 Streamlit views, OpenCV/TrOCR engines, and SQLite persistence.</p>
+
+            <div class="pipeline">
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 01</div>
+                    <h3>Page Rasterization</h3>
+                    <p>Ingests PNG, JPG, multi-frame TIFF, and multi-page PDF via PyPDFium2.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 02</div>
+                    <h3>OpenCV Enhancement</h3>
+                    <p>Deskews, denoises, crops regions, and enhances contrast via CLAHE.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 03</div>
+                    <h3>TrOCR / Tesseract</h3>
+                    <p>Segments handwritten lines for TrOCR or runs Tesseract v5 LSTM OCR.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 04</div>
+                    <h3>Diff &amp; Entity Audit</h3>
+                    <p>Extracts structured fields and logs human corrections in SQLite.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 05</div>
+                    <h3>Archive &amp; Export</h3>
+                    <p>Indexes full-text archive and exports TXT, JSON, CSV, MD &amp; PDF bundles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 SCREENSHOTS -->
+        <section class="section" id="showcase">
+            <div class="label">03 / Screenshots</div>
+            <h2 class="section-title">APPLICATION SCREENSHOTS.</h2>
+            <p class="section-description">
+                Live screens captured from the running LEKHIVRA platform across IAM Handwriting and FUNSD test samples. Click any image to view full size.
+            </p>
+
+            <div class="gallery-wrapper">
+                <div class="dashboard-showcase">
+                    <img id="galleryMainImg" src="../images/projects/day-32/01_overview.png" alt="LEKHIVRA Overview Dashboard" data-zoomable data-caption="LEKHIVRA Overview Dashboard — Document Queue KPIs, Recent Uploads &amp; Recognition Metrics">
+                </div>
+                <div class="gallery-bar">
+                    <span class="gallery-caption" id="galleryCaption">LEKHIVRA Overview Dashboard — Document Queue KPIs, Recent Uploads &amp; Recognition Metrics</span>
+                    <span class="gallery-hint">Click image to enlarge</span>
+                </div>
+                <div class="gallery-thumbs">
+                    <button type="button" class="gallery-thumb active" data-src="../images/projects/day-32/01_overview.png" data-caption="LEKHIVRA Overview Dashboard — Document Queue KPIs, Recent Uploads &amp; Recognition Metrics"><img src="../images/projects/day-32/01_overview.png" alt="Overview Thumbnail"><span>Overview</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-32/03_workspace.png" data-caption="LEKHIVRA Document Workspace — Original vs Processed OpenCV Layer Toggle, Deskew &amp; Crop Controls"><img src="../images/projects/day-32/03_workspace.png" alt="Workspace Thumbnail"><span>Workspace</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-32/04_transcription.png" data-caption="LEKHIVRA Transcription Editor — Side-by-Side Handwritten Scan &amp; Extracted Structured Entities"><img src="../images/projects/day-32/04_transcription.png" alt="Transcription Thumbnail"><span>Transcription</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-32/05_transcription_compare.png" data-caption="LEKHIVRA Unified Diff Audit — Comparing Original AI Output Against Human Corrections"><img src="../images/projects/day-32/05_transcription_compare.png" alt="Diff Audit Thumbnail"><span>Diff Compare</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-32/06_archive.png" data-caption="LEKHIVRA Document Archive — Searchable, Filterable &amp; Paginated SQLite Repository"><img src="../images/projects/day-32/06_archive.png" alt="Archive Thumbnail"><span>Archive</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-32/07_batch_processing.png" data-caption="LEKHIVRA Batch Processing — Sequential Multi-Document Queue with Retry Controls"><img src="../images/projects/day-32/07_batch_processing.png" alt="Batch Processing Thumbnail"><span>Batch Queue</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-32/08_analytics.png" data-caption="LEKHIVRA Analytics — Plotly Operational Charts Driven by Persisted SQLite Metrics"><img src="../images/projects/day-32/08_analytics.png" alt="Analytics Thumbnail"><span>Analytics</span></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 TECHNICAL SPECS -->
+        <section class="section" id="specs">
+            <div class="label">04 / Technical Details</div>
+            <h2 class="section-title">OCR PIPELINE SPECS &amp; CAPABILITIES.</h2>
+            <p class="section-description">
+                Key modules, preprocessing operations, entity extractors, and test verification documented in the repository.
+            </p>
+
+            <div class="performance-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subsystem</th>
+                            <th>Technical Implementation</th>
+                            <th>Verified Capability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Handwriting AI</strong></td>
+                            <td>OpenCV line segmentation + Microsoft TrOCR</td>
+                            <td class="metric-highlight">Local cursive &amp; natural handwriting inference</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Preprocessing</strong></td>
+                            <td>CLAHE, NLM denoise, contour deskew &amp; Otsu</td>
+                            <td class="metric-highlight">Original vs Processed visual verification</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Revision Auditing</strong></td>
+                            <td>Unified diff view + SQLite timestamped edits</td>
+                            <td class="metric-highlight">Full human-in-the-loop correction history</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Test Coverage</strong></td>
+                            <td>Pytest unit/integration + Streamlit AppTest</td>
+                            <td class="metric-highlight">Real IAM/FUNSD OCR &amp; 7-page UI checks</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 05 TECHNOLOGY STACK -->
+        <section class="section" id="stack">
+            <div class="label">05 / Tech Stack</div>
+            <h2 class="section-title">CORE TECHNOLOGIES.</h2>
+            <p class="section-description">Frameworks, OCR engines, image processing libraries, and testing tools powering LEKHIVRA.</p>
+
+            <div class="tech-grid">
+                <div class="tech">
+                    <div class="tech-type">APP FRAMEWORK</div>
+                    <div class="tech-name">Streamlit &bull; Custom CSS</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">HANDWRITING AI</div>
+                    <div class="tech-name">Microsoft TrOCR &bull; PyTorch</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">PRINTED OCR</div>
+                    <div class="tech-name">Tesseract OCR v5 &bull; pytesseract</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">VISION &amp; PDF</div>
+                    <div class="tech-name">OpenCV &bull; PyPDFium2 &bull; pdfplumber</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">DATABASE &amp; CHARTS</div>
+                    <div class="tech-name">SQLAlchemy &bull; SQLite &bull; Plotly</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">EXPORTS &amp; TESTS</div>
+                    <div class="tech-name">ReportLab &bull; Pytest &bull; AppTest</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 ROADMAP -->
+        <section class="section" id="roadmap">
+            <div class="label">06 / Next Steps</div>
+            <h2 class="section-title">FUTURE ENHANCEMENTS.</h2>
+            <p class="section-description">Upcoming improvements planned for LEKHIVRA.</p>
+
+            <div class="future-grid">
+                <div class="future">Table structure extraction for grid-based handwritten accounting ledgers.</div>
+                <div class="future">Multilingual Tamil (tam.traineddata) handwriting and form-field extraction packs.</div>
+                <div class="future">Batch ZIP archive export for entire filtered SQLite query collections.</div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final">
+            <div class="final-small">OPEN-SOURCE PROJECT &bull; GITHUB.COM/RAGURAMRRP</div>
+            <h2>EXPLORE SOURCE &amp; DOCS.</h2>
+            <p>
+                View the complete codebase, IAM/FUNSD test datasets, quick-launch scripts, and automated test suites on GitHub.
+            </p>
+            <div class="final-buttons">
+                <a class="cta" href="../document-ai.html" data-nav="../document-ai.html">&larr; Back to Document AI &amp; NLP</a>
+                <a class="cta" href="../2.html" data-nav="../2.html">All Domains</a>
+                <a class="cta" href="../assets/Ragu_Ram_P_Resume.pdf" download="Ragu_Ram_P_Resume.pdf">Download Resume (PDF)</a>
+                <a class="cta" href="https://github.com/raguramrrp/90-days-90-projects-day-32-lekhivra" target="_blank" rel="noopener noreferrer">View Source on GitHub &nearr;</a>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-transition" id="pageTransition"></div>
+    <script src="../assets/cosmic.js"></script>
+</body>
+</html>

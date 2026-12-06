@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATACRAFTR | Ragu Ram P</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/cosmic.css">
+    <link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="grid"></div>
+    <div class="blob blob-one"></div>
+    <div class="blob blob-two"></div>
+    <div class="blob blob-three"></div>
+    <div class="noise"></div>
+    <div id="particles"></div>
+
+    <!-- TOP NAVIGATION -->
+    <nav class="proj-nav">
+        <a class="pill-btn pill-btn--back" href="../ai-ml.html" data-nav="../ai-ml.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+            <span>Back to AI, ML &amp; Computer Vision</span>
+        </a>
+
+        <div class="nav-status">
+            <span class="status-dot-cyan"></span>
+            <span>RAGU RAM P &bull; PROJECT 05 OF 38</span>
+        </div>
+
+        <div class="nav-actions-right">
+            <a class="pill-btn" href="../2.html" data-nav="../2.html">Domains</a>
+            <a class="pill-btn" href="../github-vault.html" data-nav="../github-vault.html">Repositories</a>
+            <a class="pill-btn" href="https://github.com/raguramrrp/90-days-90-projects-day-35-datacraftr" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SPLIT -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="status-dot-green"></span>
+                        <span>PROJECT 05 &bull; DAY 35 OF 90 &bull; VISION &amp; NLP ANNOTATION PLATFORM</span>
+                    </div>
+                    <h1 class="hero-title">DATACRAFTR<br>ANNOTATION STUDIO.</h1>
+                    <p class="hero-text">A full-stack AI-assisted dataset annotation and quality management platform for importing Vision and NLP datasets, creating precise annotations, running local FasterRCNN &amp; Transformers pre-annotation, enforcing human review gates, and exporting validated training bundles.</p>
+                    <div class="hero-actions">
+                        <a class="btn-primary-glow" href="https://github.com/raguramrrp/90-days-90-projects-day-35-datacraftr" target="_blank" rel="noopener noreferrer">
+                            <span>View Repository on GitHub &nearr;</span>
+                        </a>
+                        <a class="pill-btn" href="#architecture">Architecture &darr;</a>
+                        <a class="pill-btn" href="#showcase">Screenshots &darr;</a>
+                    </div>
+                    <div class="hero-tags"><span class="tag">React 18</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">PyTorch FasterRCNN</span><span class="tag">Transformers</span><span class="tag">Scikit-Learn</span><span class="tag">SQLAlchemy 2.0</span><span class="tag">Playwright Verified</span></div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="image-frame">
+                        <img src="../images/projects/day-35/01_dashboard.png" alt="DATACRAFTR Preview" data-zoomable data-caption="DATACRAFTR Real-Time Analytics Dashboard — Dataset Quality Gauge, Class Distribution &amp; Review Queues">
+                    </div>
+                    <div class="floating-stat stat1">
+                        <div class="stat-small">WORKSPACE MODULES</div>
+                        <div class="stat-big green">13 Functional Pages</div>
+                    </div>
+                    <div class="floating-stat stat2">
+                        <div class="stat-small">EXPORT FORMATS</div>
+                        <div class="stat-big cyan">COCO • YOLO • VOC</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK METRICS BAR -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-number">Vision + NLP</div>
+                <div class="stat-label">Normalized Canvas &amp; NER Spans</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">Local AI</div>
+                <div class="stat-label">FasterRCNN &amp; TF-IDF Assist</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">Quality Engine</div>
+                <div class="stat-label">SHA-256 &amp; 64-bit dHash Audit</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">16 Tables</div>
+                <div class="stat-label">Alembic + RBAC Versioning</div>
+            </div>
+        </div>
+
+        <!-- 01 OVERVIEW -->
+        <section class="section" id="overview">
+            <div class="label">01 / Overview</div>
+            <h2 class="section-title">ANNOTATE, AUDIT, VERSION &amp; EXPORT VALIDATED ML DATASETS.</h2>
+            <p class="section-description">Machine learning models degrade from noisy labels, duplicate samples, train/val leakage, and unreviewed annotations. DATACRAFTR unifies interactive image &amp; text annotation, local AI pre-annotation, quality auditing, human review gates, and immutable dataset versions in a self-hosted workspace.</p>
+
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-number">01</div>
+                    <h3>Interactive Image Canvas</h3>
+                    <p>Normalized [0, 1] SVG canvas supporting Bounding Box (B), Polygon (P), Segmentation Mask (M), Keypoint (K), zoom/pan, and undo/redo.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">02</div>
+                    <h3>Text &amp; NER Span Studio</h3>
+                    <p>Exact character-offset Named Entity Recognition span highlighting, custom span labeling, document classification, and sentiment tagging.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">03</div>
+                    <h3>Local AI Pre-Annotation</h3>
+                    <p>Runs PyTorch FasterRCNN_MobileNet_V3_Large_320_FPN, Hugging Face Transformers NER/Sentiment, and zero-download TF-IDF behind human Accept/Reject gates.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">04</div>
+                    <h3>Automated Quality Inspector</h3>
+                    <p>Detects SHA-256 exact duplicates, 64-bit dHash near-duplicates, invalid coordinates, IoU >= 0.80 overlaps, invalid spans, and class imbalance.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">05</div>
+                    <h3>RBAC Review Queue</h3>
+                    <p>Backend-enforced permissions across Administrator, Project Manager, Annotator, and Reviewer roles with approve/reject/correction workflows.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">06</div>
+                    <h3>Dataset Versioning &amp; Export</h3>
+                    <p>Captures immutable manifest snapshots with diff comparisons, safe restore, and structurally validated COCO JSON, YOLO, Pascal VOC, JSONL, and CSV exports.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 ARCHITECTURE -->
+        <section class="section" id="architecture">
+            <div class="label">02 / Architecture</div>
+            <h2 class="section-title">HOW IT WORKS.</h2>
+            <p class="section-description">End-to-end dataset curation pipeline backed by FastAPI, SQLAlchemy 2.0, and React 18.</p>
+
+            <div class="pipeline">
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 01</div>
+                    <h3>Validated Ingestion</h3>
+                    <p>Pillow verification, Zip-Slip guard, SHA-256 &amp; 64-bit dHash deduplication.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 02</div>
+                    <h3>Canvas &amp; Text Studio</h3>
+                    <p>Normalized [0, 1] Vision tools and character-offset-locked NER span editor.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 03</div>
+                    <h3>Local AI Suggestions</h3>
+                    <p>FasterRCNN, Transformers, or TF-IDF proposals queued for human verification.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 04</div>
+                    <h3>Quality &amp; RBAC Gate</h3>
+                    <p>Automated duplicate/IoU/balance audit plus reviewer approval workflow.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 05</div>
+                    <h3>Version &amp; Export</h3>
+                    <p>Immutable snapshots and validated COCO, YOLO, VOC, JSONL &amp; CSV bundles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 SCREENSHOTS -->
+        <section class="section" id="showcase">
+            <div class="label">03 / Screenshots</div>
+            <h2 class="section-title">APPLICATION SCREENSHOTS.</h2>
+            <p class="section-description">
+                Live screens captured from the running application across 16:9 high-resolution viewports. Click any image to enlarge.
+            </p>
+
+            <div class="gallery-wrapper">
+                <div class="dashboard-showcase">
+                    <img id="galleryMainImg" src="../images/projects/day-35/01_dashboard.png" alt="DATACRAFTR Analytics Dashboard" data-zoomable data-caption="DATACRAFTR Dashboard — Quality Score Gauge, Class Distribution Donut &amp; Annotation Progress">
+                </div>
+                <div class="gallery-bar">
+                    <span class="gallery-caption" id="galleryCaption">DATACRAFTR Dashboard — Quality Score Gauge, Class Distribution Donut &amp; Annotation Progress</span>
+                    <span class="gallery-hint">Click image to enlarge</span>
+                </div>
+                <div class="gallery-thumbs">
+                    <button type="button" class="gallery-thumb active" data-src="../images/projects/day-35/01_dashboard.png" data-caption="DATACRAFTR Dashboard — Quality Score Gauge, Class Distribution Donut &amp; Annotation Progress"><img src="../images/projects/day-35/01_dashboard.png" alt="Dashboard Thumbnail"><span>Dashboard</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/04_image_annotation.png" data-caption="DATACRAFTR Image Annotation Workspace — Bounding Boxes, Polygons, Masks, Keypoints &amp; Zoom/Pan"><img src="../images/projects/day-35/04_image_annotation.png" alt="Image Annotation Thumbnail"><span>Image Canvas</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/05_text_annotation.png" data-caption="DATACRAFTR Text &amp; NER Studio — Exact Character-Offset Span Highlighting &amp; Classification"><img src="../images/projects/day-35/05_text_annotation.png" alt="Text Annotation Thumbnail"><span>Text &amp; NER</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/06_ai_suggestions.png" data-caption="DATACRAFTR Local AI Suggestions — FasterRCNN Object Detection &amp; TF-IDF Proposals"><img src="../images/projects/day-35/06_ai_suggestions.png" alt="AI Suggestions Thumbnail"><span>AI Suggestions</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/07_review_queue.png" data-caption="DATACRAFTR RBAC Review Queue — Approve, Reject &amp; Correction Workflows with Audit History"><img src="../images/projects/day-35/07_review_queue.png" alt="Review Queue Thumbnail"><span>Review Queue</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/08_dataset_quality.png" data-caption="DATACRAFTR Automated Dataset Quality Inspector — Duplicates, IoU Overlaps &amp; Class Imbalance"><img src="../images/projects/day-35/08_dataset_quality.png" alt="Dataset Quality Thumbnail"><span>Quality Audit</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/11_dataset_versions.png" data-caption="DATACRAFTR Dataset Versioning — Immutable Manifest Snapshots, Diffs &amp; Safe Restoration"><img src="../images/projects/day-35/11_dataset_versions.png" alt="Dataset Versions Thumbnail"><span>Versions</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-35/12_export_centre.png" data-caption="DATACRAFTR Validated Export Centre — COCO JSON, YOLO, Pascal VOC, JSONL &amp; CSV Bundles"><img src="../images/projects/day-35/12_export_centre.png" alt="Export Centre Thumbnail"><span>Export Centre</span></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 TECHNICAL SPECS -->
+        <section class="section" id="specs">
+            <div class="label">04 / Technical Details</div>
+            <h2 class="section-title">ANNOTATION &amp; QUALITY SPECS.</h2>
+            <p class="section-description">
+                Key modules, safety guards, AI engines, and automated verification checks documented in the repository.
+            </p>
+
+            <div class="performance-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subsystem</th>
+                            <th>Technical Implementation</th>
+                            <th>Verified Capability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Vision &amp; NLP Models</strong></td>
+                            <td>FasterRCNN MobileNetV3, Transformers &amp; TF-IDF</td>
+                            <td class="metric-highlight">Local AI pre-annotation with human review gate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Quality Engine</strong></td>
+                            <td>SHA-256, 64-bit dHash, IoU &gt;= 0.80 &amp; span audit</td>
+                            <td class="metric-highlight">Automated duplicate &amp; label integrity scoring</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Security &amp; Ingestion</strong></td>
+                            <td>bcrypt, JWT RBAC &amp; Zip-Slip 250 MB cap</td>
+                            <td class="metric-highlight">Role-isolated review &amp; safe archive uploads</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Verification Suite</strong></td>
+                            <td>Ruff, Pytest, TypeScript/Vite, Vitest &amp; Playwright</td>
+                            <td class="metric-highlight">13 routes verified at 3200x1800 with zero errors</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 05 TECHNOLOGY STACK -->
+        <section class="section" id="stack">
+            <div class="label">05 / Tech Stack</div>
+            <h2 class="section-title">CORE TECHNOLOGIES.</h2>
+            <p class="section-description">Frameworks, AI engines, databases, and verification tools powering DATACRAFTR.</p>
+
+            <div class="tech-grid">
+                <div class="tech">
+                    <div class="tech-type">FRONTEND UI</div>
+                    <div class="tech-name">React 18 &bull; TypeScript &bull; Vite 6</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">BACKEND API</div>
+                    <div class="tech-name">FastAPI &bull; Pydantic v2</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">AI &amp; VISION</div>
+                    <div class="tech-name">PyTorch &bull; TorchVision &bull; OpenCV</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">NLP &amp; ML</div>
+                    <div class="tech-name">Transformers &bull; spaCy &bull; Scikit-Learn</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">DATABASE ORM</div>
+                    <div class="tech-name">SQLAlchemy 2.0 &bull; Alembic &bull; SQLite</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">TEST SUITE</div>
+                    <div class="tech-name">Pytest &bull; Vitest &bull; Playwright</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 ROADMAP -->
+        <section class="section" id="roadmap">
+            <div class="label">06 / Next Steps</div>
+            <h2 class="section-title">FUTURE ENHANCEMENTS.</h2>
+            <p class="section-description">Planned scalability and collaborative extensions for DATACRAFTR.</p>
+
+            <div class="future-grid">
+                <div class="future">PostgreSQL multi-worker deployment for concurrent large-team annotation sessions.</div>
+                <div class="future">Active-learning sample prioritization ranked by model prediction entropy.</div>
+                <div class="future">Inter-annotator agreement (Cohen's Kappa) metrics in the Analytics workspace.</div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final">
+            <div class="final-small">OPEN-SOURCE PROJECT &bull; GITHUB.COM/RAGURAMRRP</div>
+            <h2>EXPLORE SOURCE &amp; DOCS.</h2>
+            <p>
+                View the complete codebase, annotation schemas, quick-launch scripts, and automated test suites on GitHub.
+            </p>
+            <div class="final-buttons">
+                <a class="cta" href="../ai-ml.html" data-nav="../ai-ml.html">&larr; Back to AI, ML &amp; Computer Vision</a>
+                <a class="cta" href="../2.html" data-nav="../2.html">All Domains</a>
+                <a class="cta" href="../assets/Ragu_Ram_P_Resume.pdf" download="Ragu_Ram_P_Resume.pdf">Download Resume (PDF)</a>
+                <a class="cta" href="https://github.com/raguramrrp/90-days-90-projects-day-35-datacraftr" target="_blank" rel="noopener noreferrer">View Source on GitHub &nearr;</a>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-transition" id="pageTransition"></div>
+    <script src="../assets/cosmic.js"></script>
+</body>
+</html>

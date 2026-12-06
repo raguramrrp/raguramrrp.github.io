@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONGESTRA | Ragu Ram P</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/cosmic.css">
+    <link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="grid"></div>
+    <div class="blob blob-one"></div>
+    <div class="blob blob-two"></div>
+    <div class="blob blob-three"></div>
+    <div class="noise"></div>
+    <div id="particles"></div>
+
+    <!-- TOP NAVIGATION -->
+    <nav class="proj-nav">
+        <a class="pill-btn pill-btn--back" href="../analytics.html" data-nav="../analytics.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+            <span>Back to Data &amp; BI Analytics</span>
+        </a>
+
+        <div class="nav-status">
+            <span class="status-dot-cyan"></span>
+            <span>RAGU RAM P &bull; PROJECT 33 OF 38</span>
+        </div>
+
+        <div class="nav-actions-right">
+            <a class="pill-btn" href="../2.html" data-nav="../2.html">Domains</a>
+            <a class="pill-btn" href="../github-vault.html" data-nav="../github-vault.html">Repositories</a>
+            <a class="pill-btn" href="https://github.com/raguramrrp/90-days-90-projects-day-31-congestra" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SPLIT -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="status-dot-green"></span>
+                        <span>PROJECT 33 &bull; DAY 31 OF 90 &bull; GEOSPATIAL TRAFFIC ANALYTICS &amp; ML</span>
+                    </div>
+                    <h1 class="hero-title">CONGESTRA<br>TRAFFIC ANALYTICS.</h1>
+                    <p class="hero-text">An urban traffic intelligence and congestion forecasting workstation covering 15 road corridors across Tirunelveli and Palayamkottai — uniting curved OpenStreetMap/OSRM road polylines, leak-free chronological ML forecasting (91.95% accuracy), and what-if surge simulation.</p>
+                    <div class="hero-actions">
+                        <a class="btn-primary-glow" href="https://github.com/raguramrrp/90-days-90-projects-day-31-congestra" target="_blank" rel="noopener noreferrer">
+                            <span>View Repository on GitHub &nearr;</span>
+                        </a>
+                        <a class="pill-btn" href="#architecture">Architecture &darr;</a>
+                        <a class="pill-btn" href="#showcase">Screenshots &darr;</a>
+                    </div>
+                    <div class="hero-tags"><span class="tag">Python 3.11+</span><span class="tag">Streamlit</span><span class="tag">Scikit-Learn</span><span class="tag">Folium &amp; OSRM</span><span class="tag">Plotly</span><span class="tag">SQLAlchemy</span><span class="tag">ReportLab PDF</span><span class="tag">12/12 Pytest</span></div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="image-frame">
+                        <img src="../images/projects/day-31/01_overview.png" alt="CONGESTRA Preview" data-zoomable data-caption="CONGESTRA Overview Workstation — Corridor KPIs, OpenStreetMap Traffic Map &amp; 7x24 Congestion Heatmap">
+                    </div>
+                    <div class="floating-stat stat1">
+                        <div class="stat-small">CHRONOLOGICAL ML</div>
+                        <div class="stat-big green">91.95% Accuracy</div>
+                    </div>
+                    <div class="floating-stat stat2">
+                        <div class="stat-small">PYTEST SUITE</div>
+                        <div class="stat-big cyan">12 / 12 Passed</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK METRICS BAR -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-number">15 Corridors</div>
+                <div class="stat-label">Tirunelveli &amp; Palayamkottai</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">20,160 Rows</div>
+                <div class="stat-label">14-Day 15-Min Telemetry</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">0 Leakage</div>
+                <div class="stat-label">Past-Only Lag &amp; Chrono Split</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">12 / 12</div>
+                <div class="stat-label">Automated Pytest Passed</div>
+            </div>
+        </div>
+
+        <!-- 01 OVERVIEW -->
+        <section class="section" id="overview">
+            <div class="label">01 / Overview</div>
+            <h2 class="section-title">PREDICTING URBAN CONGESTION WITHOUT PAID TRAFFIC APIS.</h2>
+            <p class="section-description">Commuters and local mobility planners need clear corridor-level bottleneck diagnostics, rush-hour windows, and short-term congestion forecasts without deciphering raw sensor tables or relying on paid external APIs. CONGESTRA combines OSRM road geometry with leak-free Scikit-learn modeling.</p>
+
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-number">01</div>
+                    <h3>Overview Workstation</h3>
+                    <p>4 dynamic KPI cards (Current Traffic, Congestion Hotspots, Peak Period, Model Performance), interactive corridor map, probability donut, and Key Insights.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">02</div>
+                    <h3>OSRM Curved Traffic Map</h3>
+                    <p>OpenStreetMap Folium corridor map with curved road-following polylines color-coded by severity (Low, Moderate, High, Severe) and locality filters.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">03</div>
+                    <h3>Leak-Free Forecast Lab</h3>
+                    <p>Predicts Low/Moderate/High/Severe congestion probabilities from corridor, hour, day, traffic volume, speed, and rainfall using chronological splits.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">04</div>
+                    <h3>What-If Scenario Simulator</h3>
+                    <p>Non-destructive simulator testing -20% to +30% traffic surges, rainfall shocks, and weekday/weekend shifts without mutating stored telemetry.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">05</div>
+                    <h3>7x24 Trend &amp; Heatmap Analysis</h3>
+                    <p>Hourly congestion curves across Today/7D/30D windows, Monday-Sunday 7x24 heatmaps, and Weekday vs. Weekend comparative profiles.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-number">06</div>
+                    <h3>9-Table Relational Persistence</h3>
+                    <p>SQLAlchemy 2.x ORM supporting PostgreSQL primary with automatic SQLite fallback plus ReportLab PDF and CSV report exports.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 ARCHITECTURE -->
+        <section class="section" id="architecture">
+            <div class="label">02 / Architecture</div>
+            <h2 class="section-title">HOW IT WORKS.</h2>
+            <p class="section-description">Deterministic spatial network generator, past-only lagged feature pipeline, and multi-page Streamlit workstation.</p>
+
+            <div class="pipeline">
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 01</div>
+                    <h3>Corridor Network</h3>
+                    <p>15 Tirunelveli-Palayamkottai roads with OSRM curved LineStrings.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 02</div>
+                    <h3>Lag Feature Engine</h3>
+                    <p>Computes past-only rolling traffic windows on chronological splits.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 03</div>
+                    <h3>ML Classification</h3>
+                    <p>RandomForest, HistGradientBoosting &amp; LogisticRegression scoring.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 04</div>
+                    <h3>What-If Simulation</h3>
+                    <p>Tests traffic surge (-20% to +30%) and weather stress scenarios.</p>
+                </div>
+                <div class="arrow">&rarr;</div>
+                <div class="pipeline-node">
+                    <div class="pipeline-step">STAGE 05</div>
+                    <h3>Map &amp; PDF Reports</h3>
+                    <p>Renders Folium maps, Plotly heatmaps, CSV &amp; ReportLab PDF exports.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 SCREENSHOTS -->
+        <section class="section" id="showcase">
+            <div class="label">03 / Screenshots</div>
+            <h2 class="section-title">APPLICATION SCREENSHOTS.</h2>
+            <p class="section-description">
+                Live screens captured from the running CONGESTRA application. Click any image to view full size.
+            </p>
+
+            <div class="gallery-wrapper">
+                <div class="dashboard-showcase">
+                    <img id="galleryMainImg" src="../images/projects/day-31/01_overview.png" alt="CONGESTRA Overview Workstation" data-zoomable data-caption="CONGESTRA Overview Workstation — Dynamic Corridor KPIs, OSM Map &amp; Key Insights">
+                </div>
+                <div class="gallery-bar">
+                    <span class="gallery-caption" id="galleryCaption">CONGESTRA Overview Workstation — Dynamic Corridor KPIs, OSM Map &amp; Key Insights</span>
+                    <span class="gallery-hint">Click image to enlarge</span>
+                </div>
+                <div class="gallery-thumbs">
+                    <button type="button" class="gallery-thumb active" data-src="../images/projects/day-31/01_overview.png" data-caption="CONGESTRA Overview Workstation — Dynamic Corridor KPIs, OSM Map &amp; Key Insights"><img src="../images/projects/day-31/01_overview.png" alt="Overview Thumbnail"><span>Overview</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-31/02_traffic_map.png" data-caption="CONGESTRA Traffic Map Explorer — Curved OSRM Polylines Color-Coded by Congestion Severity"><img src="../images/projects/day-31/02_traffic_map.png" alt="Traffic Map Thumbnail"><span>Traffic Map</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-31/03_forecast_lab.png" data-caption="CONGESTRA Forecast Lab &amp; Simulator — Congestion Class Probabilities &amp; Surge Stress Testing"><img src="../images/projects/day-31/03_forecast_lab.png" alt="Forecast Lab Thumbnail"><span>Forecast Lab</span></button>
+                    <button type="button" class="gallery-thumb" data-src="../images/projects/day-31/04_trend_analysis.png" data-caption="CONGESTRA Trend Analysis — Hourly Curves, 7x24 Heatmap &amp; Weekday vs Weekend Comparison"><img src="../images/projects/day-31/04_trend_analysis.png" alt="Trend Analysis Thumbnail"><span>Trend Analysis</span></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 TECHNICAL SPECS -->
+        <section class="section" id="specs">
+            <div class="label">04 / Technical Details</div>
+            <h2 class="section-title">TRAFFIC ML SPECS &amp; CAPABILITIES.</h2>
+            <p class="section-description">
+                Key modules, leakage safeguards, geospatial geometries, and automated verification documented in the repository.
+            </p>
+
+            <div class="performance-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subsystem</th>
+                            <th>Technical Implementation</th>
+                            <th>Verified Capability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ML Forecasting</strong></td>
+                            <td>RandomForestClassifier with past-only lags</td>
+                            <td class="metric-highlight">91.95% accuracy (0.6988 macro-F1) held-out</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Geospatial Routing</strong></td>
+                            <td>OSRM curved LineString geometries + Shapely</td>
+                            <td class="metric-highlight">15 Tirunelveli &amp; Palayamkottai corridors</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Database Layer</strong></td>
+                            <td>SQLAlchemy 2.x 9-table ORM</td>
+                            <td class="metric-highlight">PostgreSQL primary + zero-config SQLite</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Test Coverage</strong></td>
+                            <td>Pytest unit &amp; integration suite</td>
+                            <td class="metric-highlight">12 / 12 automated tests passed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 05 TECHNOLOGY STACK -->
+        <section class="section" id="stack">
+            <div class="label">05 / Tech Stack</div>
+            <h2 class="section-title">CORE TECHNOLOGIES.</h2>
+            <p class="section-description">Frameworks, geospatial tools, ML models, and testing libraries powering CONGESTRA.</p>
+
+            <div class="tech-grid">
+                <div class="tech">
+                    <div class="tech-type">FRONTEND &amp; CHARTS</div>
+                    <div class="tech-name">Streamlit &bull; Plotly &bull; Custom CSS</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">GEOSPATIAL</div>
+                    <div class="tech-name">Folium &bull; OSRM &bull; Shapely</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">MACHINE LEARNING</div>
+                    <div class="tech-name">Scikit-Learn &bull; Joblib</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">DATABASE ORM</div>
+                    <div class="tech-name">SQLAlchemy 2.x &bull; SQLite / Postgres</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">EXPORTS</div>
+                    <div class="tech-name">ReportLab PDF &bull; CSV</div>
+                </div>
+                <div class="tech">
+                    <div class="tech-type">TEST SUITE</div>
+                    <div class="tech-name">Pytest (12/12 Passed)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 ROADMAP -->
+        <section class="section" id="roadmap">
+            <div class="label">06 / Next Steps</div>
+            <h2 class="section-title">FUTURE ENHANCEMENTS.</h2>
+            <p class="section-description">Upcoming live telemetry and route advisory extensions for CONGESTRA.</p>
+
+            <div class="future-grid">
+                <div class="future">Live municipal CCTV/loop-detector telemetry ingestion adapter replacing synthetic feeds.</div>
+                <div class="future">Multi-corridor alternate detour routing recommendations during Severe rush-hour alerts.</div>
+                <div class="future">Scheduled daily commuter congestion digest alerts via webhook or email.</div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final">
+            <div class="final-small">OPEN-SOURCE PROJECT &bull; GITHUB.COM/RAGURAMRRP</div>
+            <h2>EXPLORE SOURCE &amp; DOCS.</h2>
+            <p>
+                View the complete codebase, OSRM corridor dataset, quick-launch scripts, and automated test suites on GitHub.
+            </p>
+            <div class="final-buttons">
+                <a class="cta" href="../analytics.html" data-nav="../analytics.html">&larr; Back to Data &amp; BI Analytics</a>
+                <a class="cta" href="../2.html" data-nav="../2.html">All Domains</a>
+                <a class="cta" href="../assets/Ragu_Ram_P_Resume.pdf" download="Ragu_Ram_P_Resume.pdf">Download Resume (PDF)</a>
+                <a class="cta" href="https://github.com/raguramrrp/90-days-90-projects-day-31-congestra" target="_blank" rel="noopener noreferrer">View Source on GitHub &nearr;</a>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-transition" id="pageTransition"></div>
+    <script src="../assets/cosmic.js"></script>
+</body>
+</html>
