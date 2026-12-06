@@ -1294,7 +1294,9 @@ body {
 .term-channel-card,
 .macbook-base,
 .lid-cover,
-.keyboard-power-key {
+.keyboard-power-key,
+.workstation-actions,
+.workstation-actions .pill-btn {
     pointer-events: auto !important;
 }
 
@@ -2191,13 +2193,15 @@ body {
 }
 
 .workstation-actions {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
     gap: 14px;
     margin-top: 36px;
-    z-index: 28;
+    z-index: 80;
+    pointer-events: auto !important;
 }
 
 /* RESPONSIVE LAYOUT RULES */
